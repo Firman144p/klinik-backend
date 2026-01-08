@@ -50,6 +50,11 @@ app.patch('/api/appointments/:id', (req, res) => {
   });
 });
 
+// Endpoint: Root (GET /)
+app.get('/', (req, res) => {
+  res.send('Backend Klinik Gigi is running!');
+});
+
 // Jalankan server
 const PORT = 3000;
 app.listen(PORT, () => console.log(`Backend running on http://localhost:${PORT}`));
